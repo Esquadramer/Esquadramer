@@ -35,17 +35,18 @@ Tenho perfil proativo, aprendizado rápido e grande interesse em compartilhar co
 <div align="left">
     <br>
     <a href="https://www.linkedin.com/in/tiagofreitasmachado/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-
-  <a href="https://portfolio-pessoal-mu-virid.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-8b8cf5?style=for-the-badge&logoColor=white" alt="Portfolio">
-  </a>
-
-  <a href="https://www.instagram.com/__freitasmachado.index__/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-ad5beb?style=for-the-badge&logoColor=white" alt="Instagram">
-  </a>
+        <img src="./assets/badges/linkedin.svg" alt="LinkedIn">
+    </a>
+    <a href="https://portfolio-pessoal-mu-virid.vercel.app/" target="_blank">
+        <img src="./assets/badges/portfolio.svg" alt="Portfolio">
+    </a>
+    <a href="https://www.instagram.com/__freitasmachado.index__/" target="_blank">
+        <img src="./assets/badges/instagram.svg" alt="Instagram">
+    </a>
 </div>
+
+
+
 
 
 <br>
